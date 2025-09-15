@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamran's Coaching Class - Learn Web Development</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="brand">
+                    <h1>Kamran's Coaching Class</h1>
+                    <p>Learn Web Development the Easy Way!</p>
+                </div>
+                <div class="badge">100% Free Courses</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Master Web Development with <span class="highlight">Expert Guidance</span></h2>
+            <p>Join thousands of students learning HTML, CSS, and JavaScript through our comprehensive, beginner-friendly courses. All completely free!</p>
+            <div class="stats">
+                <div class="stat">👥 5,000+ Happy Students</div>
+                <div class="stat">📚 3 Comprehensive Courses</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses">
+        <div class="container">
+            <h2>Our Free Courses</h2>
+            <p class="section-subtitle">Comprehensive curriculum designed to take you from beginner to confident web developer</p>
+            
+            <div class="course-grid">
+                <div class="course-card" data-course="html">
+                    <div class="course-icon">🏗️</div>
+                    <div class="course-badge">FREE</div>
+                    <h3>HTML Fundamentals</h3>
+                    <p>Learn the building blocks of web development with HTML structure and semantics.</p>
+                    <ul class="course-topics">
+                        <li>HTML5 Elements</li>
+                        <li>Forms & Validation</li>
+                        <li>Semantic Markup</li>
+                        <li>Accessibility</li>
+                    </ul>
+                </div>
+
+                <div class="course-card" data-course="css">
+                    <div class="course-icon">🎨</div>
+                    <div class="course-badge">FREE</div>
+                    <h3>CSS Styling</h3>
+                    <p>Master the art of styling with CSS, from basics to advanced layouts.</p>
+                    <ul class="course-topics">
+                        <li>Flexbox & Grid</li>
+                        <li>Responsive Design</li>
+                        <li>Animations</li>
+                        <li>CSS Variables</li>
+                    </ul>
+                </div>
+
+                <div class="course-card" data-course="javascript">
+                    <div class="course-icon">⚡</div>
+                    <div class="course-badge">FREE</div>
+                    <h3>JavaScript Programming</h3>
+                    <p>Bring your websites to life with interactive JavaScript functionality.</p>
+                    <ul class="course-topics">
+                        <li>ES6+ Features</li>
+                        <li>DOM Manipulation</li>
+                        <li>Async Programming</li>
+                        <li>APIs & Fetch</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Form Section -->
+    <section class="registration">
+        <div class="container">
+            <h2>Start Your Journey Today</h2>
+            <p class="section-subtitle">Join our community of learners and get started with your web development journey</p>
+            
+            <div class="form-container">
+                <form id="registrationForm" class="registration-form">
+                    <h3>Registration Form</h3>
+                    <p>Fill out the form below to get started with our free courses</p>
+                    
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="skillLevel">Current Skill Level</label>
+                        <select id="skillLevel" name="skillLevel" required>
+                            <option value="">Select your current skill level</option>
+                            <option value="Professional">Professional</option>
+                            <option value="Intermediate">Intermediate</option>
+                            <option value="Beginner">Beginner</option>
+                            <option value="Kritika">Kritika</option>
+                        </select>
+                    </div>
+                    
+                    <div id="skillMessage" class="skill-message"></div>
+                    
+                    <button type="submit" class="submit-btn">Start Learning Now 🚀</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <h3>Kamran's Coaching Class</h3>
+            <p>Empowering the next generation of web developers</p>
+            <div class="footer-info">
+                <span>© 2024 All rights reserved</span>
+                <span>•</span>
+                <span>Made with ❤️ for learners</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
